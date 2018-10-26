@@ -13,6 +13,6 @@
 * Send score
 * Receive score
 * Continue playing after answering one question
-* -Client information (ip etc.)
-* -Player number information to clients
-* -Loop and send more questions
+* Client information (ip etc.)
+* Player number information to clients
+* Loop and send more questions
