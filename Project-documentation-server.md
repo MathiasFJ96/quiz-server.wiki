@@ -8,13 +8,13 @@
 
 2. Sprint
  - Getting players to join session
- - Finalaizing question class and data base
+ - Finalising question class and data base
  - Information about clients, ip etc.
  - Information to clients about player number
 
 3. Sprint
  - Getting players to join the same session
  - Send question
- - Recieve score
+ - Receive score
  - Send result
  - Loop and send more questions
