@@ -12,7 +12,8 @@
 * Compare answers 
 * Send score
 * Receive score
+* Loop and send more questions
 * Continue playing after answering one question
 * Client information (ip etc.)
 * Player number information to clients
-* Loop and send more questions
+
