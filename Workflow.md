@@ -1,6 +1,6 @@
 Below, the workflow of the program can be found and functions as a description of how the program should be run in order to function as intended. 
 
-* -Both the server and client should be downloaded.
+* Both the server and client should be downloaded.
 * A total of 4 people, each accessing separate laptops is necessary in order for the program to work.
 * One person should be running the server while the others are running the clients. 
 * The server is started with a specified server-port, which is accessed on line 24. This server-port needs to be same on all the clients as on the server.
