@@ -1,1 +1,1 @@
-https://github.com/MathiasFJ96/quiz-server/blob/master/Quizgame_Server_ClassDiagram.png
+![](https://github.com/MathiasFJ96/quiz-server/blob/master/Quizgame_Server_ClassDiagram.png)
