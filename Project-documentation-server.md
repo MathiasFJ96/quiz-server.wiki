@@ -23,3 +23,4 @@
 - Resting the game if the players want- playagain
 - Score system that keeps track of leading player
 - closing the serversocket when a player stops his client
+- shuffle question number
