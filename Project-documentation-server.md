@@ -18,3 +18,8 @@
  - Receive score
  - Send result
  - Loop and send more questions
+4.
+- WinCondition
+- Resting the game if the players want- playagain
+- Score system that keeps track of leading player
+- closing the serversocket when a player stops his client
