@@ -18,7 +18,7 @@
  - Receive score
  - Send result
  - Loop and send more questions
-4.
+4. Sprint
 - WinCondition
 - Resting the game if the players want- playagain
 - Score system that keeps track of leading player
