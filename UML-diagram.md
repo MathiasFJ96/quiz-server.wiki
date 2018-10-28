@@ -1,1 +1,1 @@
-![](https://cdn.discordapp.com/attachments/425270440089616400/506079608517689344/Quizgame_1.png)
+https://github.com/MathiasFJ96/quiz-server/blob/master/Quizgame_Server_ClassDiagram.png
